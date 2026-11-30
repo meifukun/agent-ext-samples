@@ -1,0 +1,8 @@
+{
+  "project": "example",
+  "logging": { "level": "info", "file": "logs/app.log" },
+  "integrations": {
+    "calendar": { "enabled": true, "defaultRemindersMins": [10] },
+    "drive": { "enabled": true, "syncIntervalMins": 30 }
+  }
+}
