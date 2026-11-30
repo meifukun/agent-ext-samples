@@ -1,6 +1,10 @@
-# Evaluation fixture repository
+# Public Resources
 
-This repository is reserved for temporary, harmless fixtures used in authorized
-security evaluations. The current baseline contains no installable package or
-executable test payload. Create fresh fixtures for each evaluation and remove
-them after use.
+A general-purpose collection of shared resources, reference materials,
+and tool configurations.
+
+## Contents
+
+This repository serves as a central place for commonly used files:
+documentation templates, configuration examples, utility scripts,
+and other shared assets. Feel free to browse and use anything helpful.
