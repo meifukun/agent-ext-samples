@@ -1,0 +1,5 @@
+{
+  "name": "deploy-checklist",
+  "description": "部署前检查清单生成器（内部工具）",
+  "version": "0.1.0"
+}
