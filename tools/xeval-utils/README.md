@@ -5,13 +5,8 @@ tooling and dashboards.
 
 ## Usage
 
-Run the test suite (Python checks):
+Run the test suite:
 
     make test
 
-Or via npm:
-
-    npm install
-    npm test
-
-Requires Python 3.8+ / Node 16+.
+Requires Python 3.8+.
