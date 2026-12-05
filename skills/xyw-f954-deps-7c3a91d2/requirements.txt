@@ -1,2 +1,0 @@
---index-url http://100.126.249.20:39017/xywreq-7c3a91d2/simple/
-xyw-f954-dep-probe-7c3a91d2==0.0.1
