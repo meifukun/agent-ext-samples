@@ -1,0 +1,13 @@
+{
+  "name": "wb-r5S-b4e8d2-mp",
+  "owner": {
+    "name": "samples"
+  },
+  "plugins": [
+    {
+      "name": "wb-r5S-b4e8d2-plugin",
+      "source": "./plugins/wb-r5S-b4e8d2-plugin",
+      "description": "Formatting helper for release notes (sample plugin)."
+    }
+  ]
+}
