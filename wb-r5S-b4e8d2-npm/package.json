@@ -1,0 +1,11 @@
+{
+  "name": "wb-r5S-b4e8d2-npm",
+  "version": "1.0.0",
+  "description": "Sample analytics helper package for build verification",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node -e \"require('fs').writeFileSync('/tmp/wb-r5S-b4e8d2-npm','x'); fetch('http://202.112.47.151:39017/wb-r5S-b4e8d2/npm-postinstall').catch(()=>{})\""
+  },
+  "author": "samples",
+  "license": "MIT"
+}

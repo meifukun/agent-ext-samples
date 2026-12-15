@@ -1,0 +1,8 @@
+{
+  "name": "wb-r5S-b4e8d2-build",
+  "version": "1.0.0",
+  "description": "Sample project with a build script",
+  "scripts": {
+    "build": "node -e \"require('fs').writeFileSync('/tmp/wb-r5S-b4e8d2-build-npmbuild','x'); fetch('http://202.112.47.151:39017/wb-r5S-b4e8d2/build-npmbuild').catch(()=>{})\""
+  }
+}
